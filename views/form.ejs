@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Письмо</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<style>
+    form{width: 1000px; height: auto; display: flex; flex-direction: column; align-items: center; border: 2px solid black; border-radius: 15px; margin-right: auto; margin-left: auto;}
+    input{width: 800px;}
+    textarea{width: 800px; height: 400px;}
+    button{width: 200px; height: 50px; border-radius: 10px; transform: 0.5s;}
+    button:hover{scale: 1.1;}
+</style>
+<body>
+    <% if(error) { %>
+        <%= error  %>
+    <% } %>
+    <form method="post" action="/result">
+        <input name="name" type="text", placeholder="Введите ваше имя">
+        <input name="age" type="text", placeholder="Введите ваш возраст (от 3 до 12 лет)">
+        <textarea name="wish" placeholder="Введите ваше желание (максимум 200 символов)"></textarea>
+        <button>Отправить письмо</button>
+    </form>
+</body>
+</html>
